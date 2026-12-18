@@ -1,5 +1,13 @@
 # @ktarmyshov/digraph-js
 
+## 1.0.8
+
+### Patch Changes
+
+- b644e0d: dependabot: dependency updates for PR #131
+- 8ca9de5: dependabot: dependency updates for PR #133
+- b81bf20: dependabot: dependency updates for PR #134
+
 ## 1.0.7
 
 ### Patch Changes
